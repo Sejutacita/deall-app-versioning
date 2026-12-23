@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dealls="https://dealls.com/update-rule">
     <channel>
         <title>Sejutacita - Appcast</title>
         <item>
@@ -28,6 +28,22 @@
             <enclosure url="https://apps.apple.com/us/app/dealls-jobs-loker-konsul-cv/id1624585434" sparkle:version="2.0.0" sparkle:os="ios" />
         </item>
     </channel>
+    <dealls:rule>
+        <dealls:prompt lang="en"
+            title="🚀 Upgrade Your Dealls Experience 🚀"
+            body="We've packed in some incredible enhancements that will take your Jobs &amp; Mentoring journey to the next level. To access these exciting improvements, it's time to update your app to the newest version."
+            prompt="See you at the newest version 😍"
+            update="INSTALL"
+            later="LATER"
+            ignore="IGNORE" />
+        <dealls:prompt lang="id"
+            title="🚀 Upgrade Your Dealls Experience 🚀"
+            body="We've packed in some incredible enhancements that will take your Jobs &amp; Mentoring journey to the next level. To access these exciting improvements, it's time to update your app to the newest version."
+            prompt="See you at the newest version 😍"
+            update="INSTALL"
+            later="LATER"
+            ignore="IGNORE" />
+    </dealls:rule>
 </rss>
 
 
